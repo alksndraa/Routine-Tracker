@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en" data-theme="auto">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Routine Tracker</title>
+  <meta name="claude:search" content="A phone-first daily tracker: a progress ring, a routine checklist with quality stars, unplanned activities, reading progress for books, an evening reflection with mood, energy and photos, and monthly stats. A habit tracker or daily journal. Light and dark themes, one column for phones.">
+  <meta name="description" content="A daily tracker that shows how much you actually got done.">
+  <meta name="theme-color" content="#f6f4ef" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#15171a" media="(prefers-color-scheme: dark)">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Routines">
+  <meta name="format-detection" content="telephone=no">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icons/icon-192.png" type="image/png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#routines">Skip to routines</a>
+
+  <!-- Home screen -->
+  <main class="app" id="app">
+    <p class="warn" id="storage-warn" hidden></p>
+    <header class="card header" id="header" aria-live="polite"></header>
+    <section class="nownext" id="nownext" aria-label="Now and next"></section>
+    <section class="card" id="routines" aria-labelledby="routines-h"></section>
+    <section class="card" id="extra" aria-labelledby="extra-h"></section>
+    <section class="card" id="books" aria-labelledby="books-h"></section>
+    <section class="card" id="reflection" aria-labelledby="refl-h"></section>
+    <section class="card" id="month" aria-labelledby="month-h"></section>
+    <details class="card fold" id="schedule"></details>
+    <details class="card fold" id="thismonth"></details>
+    <p class="footer"><button class="linkbtn" data-action="settings-open" id="footer-settings"></button></p>
+  </main>
+
+  <!-- Settings -->
+  <section class="app settings" id="settings" hidden aria-labelledby="settings-h"></section>
+
+  <!-- Photo viewer -->
+  <div class="lightbox" id="lightbox" hidden></div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="config.js"></script>
+  <script src="i18n/en.js"></script>
+  <script src="i18n/uk.js"></script>
+  <script src="db.js"></script>
+  <script src="demo.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
