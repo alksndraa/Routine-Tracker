@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | **My role** | Product Owner / Project Manager: problem, spec, backlog and priorities, acceptance of every increment, release decisions, self-testing |
-| **Development** | Claude (AI assistant) as the dev team. It proposed and built; I decided and accepted. No commit or repo change happened without my approval |
+| **Development** | Claude (AI assistant) as the dev team. |
 | **Timeline** | v0 prototype 24 Nov 2026 → spec 11 Dec → v1 released 28 Dec 2026 |
 
 ## Problem
