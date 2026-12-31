@@ -6,13 +6,13 @@
 
 A one-page phone app for routines, books and an evening reflection. It works offline, needs no account, and keeps all data on the device. English by default.
 
+**Product case:** the problem, MVP scope, results of a 38-day self-test, roadmap and key decisions are in [`product/`](product/README.md). I built this as Product Owner / Project Manager, with Claude (AI assistant) as the development team.
+
 <p>
   <img src="docs/home-light.png" width="260" alt="Home screen, light theme">
   <img src="docs/home-dark.png" width="260" alt="Home screen, dark theme">
   <img src="docs/month-light.png" width="260" alt="Monthly stats">
 </p>
-
-**Product case:** the problem, MVP scope, results of a 38-day self-test, roadmap and key decisions are in [`product/`](product/README.md). I built this as Product Owner / Project Manager, with Claude (AI assistant) as the development team.
 
 ## Why
 
