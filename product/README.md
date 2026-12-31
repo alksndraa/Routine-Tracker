@@ -54,7 +54,6 @@ Too many tools for tracking and no single system. Finished tasks disappear, cale
 | No analytics, ever | Privacy; success is measured from the user's own export and self-report |
 | Gentle lateness ("+2 d", never red) | Guilt makes people drop tools; late chores still got done |
 | Book input "I'm on page", not "pages read" | A +168 entry error in v0 showed counting pages is error-prone |
-| Every GitHub change needs PO approval | Accountability; came from a v0 incident where calendar blocks were deleted before approval |
 
 ## Delivery and quality
 
