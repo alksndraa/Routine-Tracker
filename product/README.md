@@ -3,6 +3,7 @@
 **I used a personal prototype for 38 days, turned what I learned into a spec, and shipped v1 as an open-source PWA.**
 
 | | |
+|---|---|
 | **My role** | Product Owner / Project Manager: problem, spec, backlog and priorities, acceptance of every increment, self-testing |
 | **Development** | Claude (AI assistant) as the dev team. |
 | **Timeline** | v0 prototype 24 Nov 2026 → spec 11 Dec → v1 released 28 Dec 2026 |
