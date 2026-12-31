@@ -6,7 +6,7 @@
 
 A one-page phone app for routines, books and an evening reflection. It works offline, needs no account, and keeps all data on the device. English by default.
 
-**Product case:** the problem, MVP scope, results of a 38-day self-test, roadmap and key decisions are in [`product/`](product/README.md). I built this as Product Owner / Project Manager, with Claude (AI assistant) as the development team.
+**Product case:** the problem, MVP scope, results of a 38-day self-test, roadmap and key decisions are in [`product/`](product/README.md). I built this as Product Owner / Project Manager, with Claude (AI assistant) as the development team. The live backlog (user stories, estimates, status) is on the [Kanban board](https://github.com/users/alksndraa/projects/2/views/1).
 
 <p>
   <img src="docs/home-light.png" width="260" alt="Home screen, light theme">
@@ -112,7 +112,7 @@ No frameworks and no build step: the files are served as they are.
 
 ## Roadmap
 
-Based on the 38-day self-test (details in [`product/`](product/README.md)):
+Based on the 38-day self-test (details in [`product/`](product/README.md)). Live status is on the [Kanban board](https://github.com/users/alksndraa/projects/2/views/1).
 
 - **Next (v1.1):** pause or archive routines, with a gentle "still realistic?" prompt; weekly targets ("3× a week") for fixed routines; the evening reflection as one concept, not a block plus a routine; a backup reminder.
 - **Next (v1.2), calendar module:** `.ics` export with recurring events, flexible reminders (snooze, reschedule, per-routine time), then Google Calendar sync.

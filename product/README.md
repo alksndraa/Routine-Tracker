@@ -41,6 +41,8 @@ Too many tools for tracking and no single system. Finished tasks disappear, cale
 
 ## Roadmap
 
+The live backlog, with user stories, acceptance criteria and estimates, is on the [Kanban board](https://github.com/users/alksndraa/projects/2/views/1).
+
 - **Now (v1):** core tracker, offline PWA, settings, backup. Open item: real-iPhone test.
 - **Next (v1.1, from the self-test):** pause or archive routines with a "still realistic?" prompt; weekly targets ("3× a week"); reflection as one concept, not a block plus a routine; research why "Unplanned" goes unused; backup reminder.
 - **Next (v1.2):** calendar module with **flexible reminders** (snooze, reschedule, per-routine time).
