@@ -2,6 +2,8 @@
 
 **A daily tracker that shows how much you actually got done.**
 
+**[Open the app →](https://alksndraa.github.io/Routine-Tracker/)** Best on iPhone: open it in Safari → Share → Add to Home Screen.
+
 A one-page phone app for routines, books and an evening reflection. It works offline, needs no account, and keeps all data on the device. English by default.
 
 <p>
@@ -10,7 +12,7 @@ A one-page phone app for routines, books and an evening reflection. It works off
   <img src="docs/month-light.png" width="260" alt="Monthly stats">
 </p>
 
-**Product case:** how this was scoped, prioritised, built and tested, including a 38-day self-test, user stories, roadmap and decision log, is in [`product/`](product/README.md).
+**Product case:** the problem, MVP scope, results of a 38-day self-test, roadmap and key decisions are in [`product/`](product/README.md). I built this as Product Owner / Project Manager, with Claude (AI assistant) as the development team.
 
 ## Why
 
@@ -110,16 +112,11 @@ No frameworks and no build step: the files are served as they are.
 
 ## Roadmap
 
-Optional modules (switched on with the `modules` flags in the config):
-- **Calendar:** `.ics` export with recurring events and reminders, then Google Calendar sync.
-- **Daily affirmations:** an optional module that writes affirmations on the user's request.
+Based on the 38-day self-test (details in [`product/`](product/README.md)):
 
-Later ideas:
-- Voice input: "I just did X" becomes an unplanned entry.
-- Time spent per activity in minutes, including "time on social media".
-- A "what counts as done" rule per routine.
-- A monthly review compared with the previous month.
-- Sync between devices (a file in Drive/iCloud or an optional backend).
+- **Next (v1.1):** pause or archive routines, with a gentle "still realistic?" prompt; weekly targets ("3× a week") for fixed routines; the evening reflection as one concept, not a block plus a routine; a backup reminder.
+- **Next (v1.2), calendar module:** `.ics` export with recurring events, flexible reminders (snooze, reschedule, per-routine time), then Google Calendar sync.
+- **Later:** **Pomodoro timer** linked to routines (time spent on work, study and courses); optional daily affirmations written on the user's request; voice input ("I just did X"); time per activity; a monthly review compared with the previous month; sync between devices.
 
 ## Contributing
 

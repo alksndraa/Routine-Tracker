@@ -14,7 +14,7 @@ Too many tools for tracking and no single system. Finished tasks disappear, cale
 
 **For whom:** people with low "activation energy" for tracking. If logging takes more than two taps, it doesn't happen. *Source: my own experience, so treated as a hypothesis, not validated research.*
 
-## MVP scope (MoSCoW)
+## MVP scope
 
 - **Must:** check off routines in ≤ 2 taps; weekday and every-N-days schedules; live progress ring; custom items without code; offline with local data and JSON backup; mood and energy reflection.
 - **Should:** book progress by page; unplanned activities; monthly stats; note and photos; settings screen.
@@ -44,7 +44,7 @@ Too many tools for tracking and no single system. Finished tasks disappear, cale
 - **Now (v1):** core tracker, offline PWA, settings, backup. Open item: real-iPhone test.
 - **Next (v1.1, from the self-test):** pause or archive routines with a "still realistic?" prompt; weekly targets ("3× a week"); reflection as one concept, not a block plus a routine; research why "Unplanned" goes unused; backup reminder.
 - **Next (v1.2):** calendar module with **flexible reminders** (snooze, reschedule, per-routine time).
-- **Later:** Pomodoro timer, optional AI-generated affirmations, validating the persona with 3–5 other users.
+- **Later:** **Pomodoro timer** linked to routines, to track time spent on work, study and courses; optional AI-generated affirmations; validating the persona with 3–5 other users.
 
 ## Key decisions
 
