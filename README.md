@@ -10,6 +10,8 @@ A one-page phone app for routines, books and an evening reflection. It works off
   <img src="docs/month-light.png" width="260" alt="Monthly stats">
 </p>
 
+**Product case:** how this was scoped, prioritised, built and tested, including a 38-day self-test, user stories, roadmap and decision log, is in [`product/`](product/README.md).
+
 ## Why
 
 You're busy all day, and in the evening it still feels like you did nothing. To-do apps don't fix that: finished tasks disappear and progress stays invisible. Routine Tracker does the opposite: every action instantly moves a number or a bar.
