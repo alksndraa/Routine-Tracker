@@ -2,7 +2,7 @@
 
 **A daily tracker that shows how much you actually got done.**
 
-A one-page phone app for routines, books and an evening reflection. It works offline, needs no account, and keeps all data on the device. English by default, Ukrainian included.
+A one-page phone app for routines, books and an evening reflection. It works offline, needs no account, and keeps all data on the device. English by default.
 
 <p>
   <img src="docs/home-light.png" width="260" alt="Home screen, light theme">
